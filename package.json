@@ -1,0 +1,14 @@
+{
+  "name": "talari-guestbook",
+  "version": "1.0.0",
+  "description": "A guestbook with accounts — sign up, sign in, leave a message.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
